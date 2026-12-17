@@ -42,4 +42,4 @@ When the custom domain is ready, update `site` and `base` in `astro.config.mjs`,
 
 ## CMS note
 
-Pages CMS is intended to become the owner-facing editing layer. The content should be migrated from the prototype TypeScript file into individual Markdown or JSON files before inviting nontechnical editors, so each player and case is a separate editable record.
+Pages CMS is intended to become the owner-facing editing layer. The prototype keeps sample content in one typed data module so the first visual build stays compact. Before inviting nontechnical editors, migrate players and cases into individual Markdown or JSON records and add a root `.pages.yml` configuration for those folders. This avoids exposing a misleading form against the temporary prototype data shape.
