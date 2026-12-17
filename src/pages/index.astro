@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CaseCard from '../components/CaseCard.astro';
+import { cases } from '../data/collection';
+---
+<BaseLayout title="The Baseball Collection">
+  <section class="hero">
+    <div class="hero-copy"><span class="eyebrow">A private archive · Est. 2024</span><h1>Every signature<br /><i>has a story.</i></h1><p>Welcome to a collection of autographed baseballs honoring the players, pioneers, and personalities who shaped the game.</p><a class="button" href="/baseball-collection/cases/">Explore the cases <span>↗</span></a></div>
+    <div class="hero-note"><span class="rule"></span><p>Six display cases<br />150+ baseballs<br />One enduring game</p></div>
+  </section>
+  <section class="intro"><div><span class="eyebrow">The archive</span><h2>A game measured<br />in <i>generations.</i></h2></div><p>Each case is a chapter in baseball history. Scan a case to explore the names on the shelves, then step closer to the careers behind each signature.</p></section>
+  <section class="case-section"><div class="section-heading"><div><span class="eyebrow">Browse the collection</span><h2>The display cases</h2></div><a href="/baseball-collection/cases/">View directory <span>↗</span></a></div><div class="case-grid">{cases.map((item) => <CaseCard item={item} />)}</div></section>
+</BaseLayout>
+
+<style>
+  .hero { display:grid; grid-template-columns:minmax(0,1fr) 230px; gap:60px; margin:0 auto; max-width:1240px; min-height:590px; padding:120px 32px 90px; }
+  .hero-copy { max-width:700px; }
+  h1 { font-size:clamp(58px,8vw,110px); line-height:.94; margin:24px 0 31px; }
+  h1 i,h2 i { color:var(--red); font-style:italic; }
+  .hero-copy p { color:var(--muted); font-size:16px; line-height:1.7; margin:0 0 32px; max-width:390px; }
+  .button span { font-size:16px; margin-left:13px; }
+  .hero-note { align-self:end; border-top:1px solid var(--ink); color:var(--muted); font-size:12px; letter-spacing:.06em; line-height:1.8; padding-top:13px; text-transform:uppercase; }
+  .intro { background:var(--ink); color:var(--paper); display:grid; grid-template-columns:1fr 1fr; gap:100px; padding:75px max(32px,calc((100vw - 1176px)/2)); }
+  h2 { font-size:clamp(39px,5vw,63px); line-height:1; margin-top:19px; }
+  .intro p { align-self:end; color:#c3c8cc; font-family:'Playfair Display',Georgia,serif; font-size:20px; line-height:1.55; max-width:480px; }
+  .case-section { margin:0 auto; max-width:1240px; padding:100px 32px 0; }
+  .section-heading { align-items:end; display:flex; justify-content:space-between; margin-bottom:38px; }
+  .section-heading a { color:var(--red); font-size:11px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; }
+  .section-heading a span { font-size:16px; margin-left:7px; }
+  .case-grid { display:grid; gap:42px 24px; grid-template-columns:repeat(3,1fr); }
+  @media (max-width:800px) { .hero { gap:40px; grid-template-columns:1fr; min-height:0; padding:90px 20px 65px; } .hero-note { display:none; } .intro { gap:35px; grid-template-columns:1fr; padding:55px 20px; } .intro p { margin:0; } .case-section { padding:65px 20px 0; } .case-grid { grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:520px) { h1 { font-size:58px; } .case-grid { gap:30px 16px; grid-template-columns:1fr; } .section-heading { align-items:flex-start; flex-direction:column; gap:20px; } }
+</style>

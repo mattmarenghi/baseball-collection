@@ -1,0 +1,14 @@
+{
+  "media": { "together": "public/images" },
+  "content": {
+    "collections": [
+      {
+        "name": "players",
+        "label": "Players",
+        "type": "file",
+        "path": "src/data/collection.ts",
+        "exclude": ["^export", "^type", "^const cases", "^export const cases"]
+      }
+    ]
+  }
+}

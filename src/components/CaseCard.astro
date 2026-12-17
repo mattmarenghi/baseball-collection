@@ -1,0 +1,18 @@
+---
+const { item } = Astro.props;
+---
+<a class="case-card" href={`/baseball-collection/cases/${item.slug}/`}>
+  <div class="image-wrap"><img src={item.image} alt={`${item.title} display case`} loading="lazy" /><span class="number">{item.number}</span></div>
+  <div class="card-copy"><div><span class="eyebrow">{item.subtitle}</span><h3>{item.title}</h3></div><span class="arrow">↗</span></div>
+</a>
+
+<style>
+  .case-card { display:block; }
+  .image-wrap { background:#ddd; overflow:hidden; position:relative; }
+  img { aspect-ratio:4/5; display:block; object-fit:cover; transition:transform .35s ease-out; width:100%; }
+  .case-card:hover img { transform:scale(1.025); }
+  .number { background:var(--red); color:#fff; font-size:11px; font-weight:600; left:0; padding:8px 10px; position:absolute; top:0; }
+  .card-copy { align-items:flex-start; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; padding:16px 0 19px; }
+  h3 { font-size:22px; margin-top:6px; }
+  .arrow { color:var(--red); font-size:22px; }
+</style>
