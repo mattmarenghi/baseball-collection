@@ -42,4 +42,4 @@ When the custom domain is ready, update `site` and `base` in `astro.config.mjs`,
 
 ## CMS note
 
-Pages CMS is intended to become the owner-facing editing layer. The prototype keeps sample content in one typed data module so the first visual build stays compact. Before inviting nontechnical editors, migrate players and cases into individual Markdown or JSON records and add a root `.pages.yml` configuration for those folders. This avoids exposing a misleading form against the temporary prototype data shape.
+Pages CMS is now configured through [`.pages.yml`](.pages.yml). The prototype player records live in [`src/content/players.json`](src/content/players.json) as a single editable list: every physical position has a record, with `contentStatus` distinguishing source-ready, needs-review, and placeholder entries. The generation script is retained for rebuilding the initial 150-position scaffold; future owner edits should be made in Pages CMS.

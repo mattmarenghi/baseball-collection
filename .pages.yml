@@ -1,0 +1,46 @@
+media:
+  input: public/images
+  output: /images
+
+content:
+  - name: player_records
+    label: Player records
+    type: file
+    path: src/content/players.json
+    fields:
+      - name: players
+        label: Players
+        type: object
+        list: true
+        fields:
+          - name: slug
+            type: string
+            required: true
+          - name: name
+            type: string
+            required: true
+          - name: kicker
+            type: string
+          - name: role
+            type: string
+          - name: years
+            type: string
+          - name: bio
+            type: text
+          - name: achievements
+            type: string
+            list: true
+          - name: sourceUrl
+            type: string
+          - name: caseSlug
+            type: string
+          - name: caseNumber
+            type: string
+          - name: row
+            type: number
+          - name: column
+            type: number
+          - name: contentStatus
+            type: select
+            options:
+              values: [source-ready, needs-review, placeholder]
