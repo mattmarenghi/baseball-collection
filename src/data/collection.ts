@@ -15,6 +15,7 @@ export type Player = {
   column: number;
   contentStatus: 'source-ready' | 'placeholder' | 'needs-review';
   sourceUrl?: string;
+  crop: { x: number; y: number; width: number; height: number };
 };
 
 export type CaseRecord = {

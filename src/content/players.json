@@ -16,7 +16,13 @@
     "caseNumber": "01",
     "row": 1,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 60,
+      "y": 135,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "derek-jeter",
@@ -35,7 +41,13 @@
     "caseNumber": "01",
     "row": 1,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 185,
+      "y": 135,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "rickey-henderson",
@@ -54,7 +66,13 @@
     "caseNumber": "01",
     "row": 1,
     "column": 3,
-    "contentStatus": "source-ready"
+    "contentStatus": "source-ready",
+    "crop": {
+      "x": 310,
+      "y": 135,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "ichiro-suzuki",
@@ -73,7 +91,13 @@
     "caseNumber": "01",
     "row": 1,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 435,
+      "y": 135,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "ken-griffey-jr",
@@ -92,7 +116,13 @@
     "caseNumber": "01",
     "row": 1,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 560,
+      "y": 135,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "george-brett",
@@ -111,7 +141,13 @@
     "caseNumber": "01",
     "row": 2,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 60,
+      "y": 290,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "mike-schmidt",
@@ -130,7 +166,13 @@
     "caseNumber": "01",
     "row": 2,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 185,
+      "y": 290,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "johnny-bench",
@@ -149,7 +191,13 @@
     "caseNumber": "01",
     "row": 2,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 310,
+      "y": 290,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "reggie-jackson",
@@ -168,7 +216,13 @@
     "caseNumber": "01",
     "row": 2,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 435,
+      "y": 290,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "tony-gwynn",
@@ -187,7 +241,13 @@
     "caseNumber": "01",
     "row": 2,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 560,
+      "y": 290,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "joe-dimaggio",
@@ -206,7 +266,13 @@
     "caseNumber": "01",
     "row": 3,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 60,
+      "y": 445,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "ted-williams",
@@ -225,7 +291,13 @@
     "caseNumber": "01",
     "row": 3,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 185,
+      "y": 445,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "willie-mays",
@@ -244,7 +316,13 @@
     "caseNumber": "01",
     "row": 3,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 310,
+      "y": 445,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "mickey-mantle",
@@ -263,7 +341,13 @@
     "caseNumber": "01",
     "row": 3,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 435,
+      "y": 445,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "hank-aaron",
@@ -282,7 +366,13 @@
     "caseNumber": "01",
     "row": 3,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 560,
+      "y": 445,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "frank-robinson",
@@ -301,7 +391,13 @@
     "caseNumber": "01",
     "row": 4,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 60,
+      "y": 600,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "stan-musial",
@@ -320,7 +416,13 @@
     "caseNumber": "01",
     "row": 4,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 185,
+      "y": 600,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "sandy-koufax",
@@ -339,7 +441,13 @@
     "caseNumber": "01",
     "row": 4,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 310,
+      "y": 600,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "bob-gibson",
@@ -358,7 +466,13 @@
     "caseNumber": "01",
     "row": 4,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 435,
+      "y": 600,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "nolan-ryan",
@@ -377,7 +491,13 @@
     "caseNumber": "01",
     "row": 4,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 560,
+      "y": 600,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "greg-maddux",
@@ -396,7 +516,13 @@
     "caseNumber": "01",
     "row": 5,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 60,
+      "y": 755,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "pedro-martinez",
@@ -415,7 +541,13 @@
     "caseNumber": "01",
     "row": 5,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 185,
+      "y": 755,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "tom-seaver",
@@ -434,7 +566,13 @@
     "caseNumber": "01",
     "row": 5,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 310,
+      "y": 755,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "randy-johnson",
@@ -453,7 +591,13 @@
     "caseNumber": "01",
     "row": 5,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 435,
+      "y": 755,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "mariano-rivera",
@@ -472,7 +616,13 @@
     "caseNumber": "01",
     "row": 5,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 560,
+      "y": 755,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "connie-mack",
@@ -491,7 +641,13 @@
     "caseNumber": "02",
     "row": 1,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 45,
+      "y": 135,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "joe-sewell",
@@ -510,7 +666,13 @@
     "caseNumber": "02",
     "row": 1,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 180,
+      "y": 135,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "bill-terry",
@@ -529,7 +691,13 @@
     "caseNumber": "02",
     "row": 1,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 315,
+      "y": 135,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "billy-herman",
@@ -548,7 +716,13 @@
     "caseNumber": "02",
     "row": 1,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 450,
+      "y": 135,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "rick-ferrell",
@@ -567,7 +741,13 @@
     "caseNumber": "02",
     "row": 1,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 585,
+      "y": 135,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "lefty-gomez",
@@ -586,7 +766,13 @@
     "caseNumber": "02",
     "row": 2,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 45,
+      "y": 290,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "carl-hubbell",
@@ -605,7 +791,13 @@
     "caseNumber": "02",
     "row": 2,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 180,
+      "y": 290,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "johnny-mize",
@@ -624,7 +816,13 @@
     "caseNumber": "02",
     "row": 2,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 315,
+      "y": 290,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "luke-appling",
@@ -643,7 +841,13 @@
     "caseNumber": "02",
     "row": 2,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 450,
+      "y": 290,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "bill-dickey",
@@ -662,7 +866,13 @@
     "caseNumber": "02",
     "row": 2,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 585,
+      "y": 290,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "judy-johnson",
@@ -681,7 +891,13 @@
     "caseNumber": "02",
     "row": 3,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 45,
+      "y": 445,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "cool-papa-bell",
@@ -700,7 +916,13 @@
     "caseNumber": "02",
     "row": 3,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 180,
+      "y": 445,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "buck-leonard",
@@ -719,7 +941,13 @@
     "caseNumber": "02",
     "row": 3,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 315,
+      "y": 445,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "buck-o-neil",
@@ -738,7 +966,13 @@
     "caseNumber": "02",
     "row": 3,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 450,
+      "y": 445,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "leon-day",
@@ -757,7 +991,13 @@
     "caseNumber": "02",
     "row": 3,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 585,
+      "y": 445,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "ray-dandridge",
@@ -776,7 +1016,13 @@
     "caseNumber": "02",
     "row": 4,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 45,
+      "y": 600,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "larry-doby",
@@ -795,7 +1041,13 @@
     "caseNumber": "02",
     "row": 4,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 180,
+      "y": 600,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "monte-irvin",
@@ -814,7 +1066,13 @@
     "caseNumber": "02",
     "row": 4,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 315,
+      "y": 600,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "minnie-minoso",
@@ -833,7 +1091,13 @@
     "caseNumber": "02",
     "row": 4,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 450,
+      "y": 600,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "lou-boudreau",
@@ -852,7 +1116,13 @@
     "caseNumber": "02",
     "row": 4,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 585,
+      "y": 600,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "bobby-doerr",
@@ -871,7 +1141,13 @@
     "caseNumber": "02",
     "row": 5,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 45,
+      "y": 755,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "enos-slaughter",
@@ -890,7 +1166,13 @@
     "caseNumber": "02",
     "row": 5,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 180,
+      "y": 755,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "phil-rizzuto",
@@ -909,7 +1191,13 @@
     "caseNumber": "02",
     "row": 5,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 315,
+      "y": 755,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "red-schoendienst",
@@ -928,7 +1216,13 @@
     "caseNumber": "02",
     "row": 5,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 450,
+      "y": 755,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "ralph-kiner",
@@ -947,7 +1241,13 @@
     "caseNumber": "02",
     "row": 5,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 585,
+      "y": 755,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "early-wynn",
@@ -966,7 +1266,13 @@
     "caseNumber": "03",
     "row": 1,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 50,
+      "y": 135,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "george-kell",
@@ -985,7 +1291,13 @@
     "caseNumber": "03",
     "row": 1,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 185,
+      "y": 135,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "bob-lemon",
@@ -1004,7 +1316,13 @@
     "caseNumber": "03",
     "row": 1,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 320,
+      "y": 135,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "jim-bunning",
@@ -1023,7 +1341,13 @@
     "caseNumber": "03",
     "row": 1,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 455,
+      "y": 135,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "robin-roberts",
@@ -1042,7 +1366,13 @@
     "caseNumber": "03",
     "row": 1,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 590,
+      "y": 135,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "richie-ashburn",
@@ -1061,7 +1391,13 @@
     "caseNumber": "03",
     "row": 2,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 50,
+      "y": 290,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "luis-aparicio",
@@ -1080,7 +1416,13 @@
     "caseNumber": "03",
     "row": 2,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 185,
+      "y": 290,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "pee-wee-reese",
@@ -1099,7 +1441,13 @@
     "caseNumber": "03",
     "row": 2,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 320,
+      "y": 290,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "bill-mazeroski",
@@ -1118,7 +1466,13 @@
     "caseNumber": "03",
     "row": 2,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 455,
+      "y": 290,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "duke-snider",
@@ -1137,7 +1491,13 @@
     "caseNumber": "03",
     "row": 2,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 590,
+      "y": 290,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "eddie-mathews",
@@ -1156,7 +1516,13 @@
     "caseNumber": "03",
     "row": 3,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 50,
+      "y": 445,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "roy-campanella",
@@ -1175,7 +1541,13 @@
     "caseNumber": "03",
     "row": 3,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 185,
+      "y": 445,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "yogi-berra",
@@ -1194,7 +1566,13 @@
     "caseNumber": "03",
     "row": 3,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 320,
+      "y": 445,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "al-kaline",
@@ -1213,7 +1591,13 @@
     "caseNumber": "03",
     "row": 3,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 455,
+      "y": 445,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "ernie-banks",
@@ -1232,7 +1616,13 @@
     "caseNumber": "03",
     "row": 3,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 590,
+      "y": 445,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "orlando-cepeda",
@@ -1251,7 +1641,13 @@
     "caseNumber": "03",
     "row": 4,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 50,
+      "y": 600,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "harmon-killebrew",
@@ -1270,7 +1666,13 @@
     "caseNumber": "03",
     "row": 4,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 185,
+      "y": 600,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "brooks-robinson",
@@ -1289,7 +1691,13 @@
     "caseNumber": "03",
     "row": 4,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 320,
+      "y": 600,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "carl-yastrzemski",
@@ -1308,7 +1716,13 @@
     "caseNumber": "03",
     "row": 4,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 455,
+      "y": 600,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "willie-mccovey",
@@ -1327,7 +1741,13 @@
     "caseNumber": "03",
     "row": 4,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 590,
+      "y": 600,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "juan-marichal",
@@ -1346,7 +1766,13 @@
     "caseNumber": "03",
     "row": 5,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 50,
+      "y": 755,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "warren-spahn",
@@ -1365,7 +1791,13 @@
     "caseNumber": "03",
     "row": 5,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 185,
+      "y": 755,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "whitey-ford",
@@ -1384,7 +1816,13 @@
     "caseNumber": "03",
     "row": 5,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 320,
+      "y": 755,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "bob-feller",
@@ -1403,7 +1841,13 @@
     "caseNumber": "03",
     "row": 5,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 455,
+      "y": 755,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "billy-williams",
@@ -1422,7 +1866,13 @@
     "caseNumber": "03",
     "row": 5,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 590,
+      "y": 755,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "jim-kaat",
@@ -1441,7 +1891,13 @@
     "caseNumber": "04",
     "row": 1,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 35,
+      "y": 95,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "jack-morris",
@@ -1460,7 +1916,13 @@
     "caseNumber": "04",
     "row": 1,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 175,
+      "y": 95,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "steve-carlton",
@@ -1479,7 +1941,13 @@
     "caseNumber": "04",
     "row": 1,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 315,
+      "y": 95,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "fergie-jenkins",
@@ -1498,7 +1966,13 @@
     "caseNumber": "04",
     "row": 1,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 455,
+      "y": 95,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "don-drysdale",
@@ -1517,7 +1991,13 @@
     "caseNumber": "04",
     "row": 1,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 595,
+      "y": 95,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "tony-oliva",
@@ -1536,7 +2016,13 @@
     "caseNumber": "04",
     "row": 2,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 35,
+      "y": 245,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "tony-perez",
@@ -1555,7 +2041,13 @@
     "caseNumber": "04",
     "row": 2,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 175,
+      "y": 245,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "dave-parker",
@@ -1574,7 +2066,13 @@
     "caseNumber": "04",
     "row": 2,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 315,
+      "y": 245,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "ron-santo",
@@ -1593,7 +2091,13 @@
     "caseNumber": "04",
     "row": 2,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 455,
+      "y": 245,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "ted-simmons",
@@ -1612,7 +2116,13 @@
     "caseNumber": "04",
     "row": 2,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 595,
+      "y": 245,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "joe-morgan",
@@ -1631,7 +2141,13 @@
     "caseNumber": "04",
     "row": 3,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 35,
+      "y": 395,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "rod-carew",
@@ -1650,7 +2166,13 @@
     "caseNumber": "04",
     "row": 3,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 175,
+      "y": 395,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "robin-yount",
@@ -1669,7 +2191,13 @@
     "caseNumber": "04",
     "row": 3,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 315,
+      "y": 395,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "eddie-murray",
@@ -1688,7 +2216,13 @@
     "caseNumber": "04",
     "row": 3,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 455,
+      "y": 395,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "paul-molitor",
@@ -1707,7 +2241,13 @@
     "caseNumber": "04",
     "row": 3,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 595,
+      "y": 395,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "willie-stargell",
@@ -1726,7 +2266,13 @@
     "caseNumber": "04",
     "row": 4,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 35,
+      "y": 545,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "lou-brock",
@@ -1745,7 +2291,13 @@
     "caseNumber": "04",
     "row": 4,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 175,
+      "y": 545,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "pete-rose",
@@ -1764,7 +2316,13 @@
     "caseNumber": "04",
     "row": 4,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 315,
+      "y": 545,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "dave-winfield",
@@ -1783,7 +2341,13 @@
     "caseNumber": "04",
     "row": 4,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 455,
+      "y": 545,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "wade-boggs",
@@ -1802,7 +2366,13 @@
     "caseNumber": "04",
     "row": 4,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 595,
+      "y": 545,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "gary-carter",
@@ -1821,7 +2391,13 @@
     "caseNumber": "04",
     "row": 5,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 35,
+      "y": 695,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "carlton-fisk",
@@ -1840,7 +2416,13 @@
     "caseNumber": "04",
     "row": 5,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 175,
+      "y": 695,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "ryne-sandberg",
@@ -1859,7 +2441,13 @@
     "caseNumber": "04",
     "row": 5,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 315,
+      "y": 695,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "andre-dawson",
@@ -1878,7 +2466,13 @@
     "caseNumber": "04",
     "row": 5,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 455,
+      "y": 695,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "jim-rice",
@@ -1897,7 +2491,13 @@
     "caseNumber": "04",
     "row": 5,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 595,
+      "y": 695,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "cc-sabathia",
@@ -1916,7 +2516,13 @@
     "caseNumber": "05",
     "row": 1,
     "column": 1,
-    "contentStatus": "source-ready"
+    "contentStatus": "source-ready",
+    "crop": {
+      "x": 55,
+      "y": 135,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "mike-mussina",
@@ -1935,7 +2541,13 @@
     "caseNumber": "05",
     "row": 1,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 185,
+      "y": 135,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "tom-glavine",
@@ -1954,7 +2566,13 @@
     "caseNumber": "05",
     "row": 1,
     "column": 3,
-    "contentStatus": "source-ready"
+    "contentStatus": "source-ready",
+    "crop": {
+      "x": 315,
+      "y": 135,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "john-smoltz",
@@ -1973,7 +2591,13 @@
     "caseNumber": "05",
     "row": 1,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 445,
+      "y": 135,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "roger-clemens",
@@ -1992,7 +2616,13 @@
     "caseNumber": "05",
     "row": 1,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 575,
+      "y": 135,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "barry-larkin",
@@ -2011,7 +2641,13 @@
     "caseNumber": "05",
     "row": 2,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 55,
+      "y": 285,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "alan-trammell",
@@ -2030,7 +2666,13 @@
     "caseNumber": "05",
     "row": 2,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 185,
+      "y": 285,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "ozzie-smith",
@@ -2049,7 +2691,13 @@
     "caseNumber": "05",
     "row": 2,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 315,
+      "y": 285,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "roberto-alomar",
@@ -2068,7 +2716,13 @@
     "caseNumber": "05",
     "row": 2,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 445,
+      "y": 285,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "tim-raines",
@@ -2087,7 +2741,13 @@
     "caseNumber": "05",
     "row": 2,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 575,
+      "y": 285,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "chipper-jones",
@@ -2106,7 +2766,13 @@
     "caseNumber": "05",
     "row": 3,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 55,
+      "y": 435,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "barry-bonds",
@@ -2125,7 +2791,13 @@
     "caseNumber": "05",
     "row": 3,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 185,
+      "y": 435,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "frank-thomas",
@@ -2144,7 +2816,13 @@
     "caseNumber": "05",
     "row": 3,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 315,
+      "y": 435,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "miguel-cabrera",
@@ -2163,7 +2841,13 @@
     "caseNumber": "05",
     "row": 3,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 445,
+      "y": 435,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "jeff-bagwell",
@@ -2182,7 +2866,13 @@
     "caseNumber": "05",
     "row": 3,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 575,
+      "y": 435,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "kirby-puckett",
@@ -2201,7 +2891,13 @@
     "caseNumber": "05",
     "row": 4,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 55,
+      "y": 585,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "vladimir-guerrero",
@@ -2220,7 +2916,13 @@
     "caseNumber": "05",
     "row": 4,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 185,
+      "y": 585,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "larry-walker",
@@ -2239,7 +2941,13 @@
     "caseNumber": "05",
     "row": 4,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 315,
+      "y": 585,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "fred-mcgriff",
@@ -2258,7 +2966,13 @@
     "caseNumber": "05",
     "row": 4,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 445,
+      "y": 585,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "jim-thome",
@@ -2277,7 +2991,13 @@
     "caseNumber": "05",
     "row": 4,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 575,
+      "y": 585,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "ivan-rodriguez",
@@ -2296,7 +3016,13 @@
     "caseNumber": "05",
     "row": 5,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 55,
+      "y": 735,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "mike-piazza",
@@ -2315,7 +3041,13 @@
     "caseNumber": "05",
     "row": 5,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 185,
+      "y": 735,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "edgar-martinez",
@@ -2334,7 +3066,13 @@
     "caseNumber": "05",
     "row": 5,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 315,
+      "y": 735,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "harold-baines",
@@ -2353,7 +3091,13 @@
     "caseNumber": "05",
     "row": 5,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 445,
+      "y": 735,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "sadaharu-oh",
@@ -2372,7 +3116,13 @@
     "caseNumber": "05",
     "row": 5,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 575,
+      "y": 735,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "doug-harvey",
@@ -2391,7 +3141,13 @@
     "caseNumber": "06",
     "row": 1,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 45,
+      "y": 130,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "jocko-conlan",
@@ -2410,7 +3166,13 @@
     "caseNumber": "06",
     "row": 1,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 180,
+      "y": 130,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "happy-chandler",
@@ -2429,7 +3191,13 @@
     "caseNumber": "06",
     "row": 1,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 315,
+      "y": 130,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "bud-selig",
@@ -2448,7 +3216,13 @@
     "caseNumber": "06",
     "row": 1,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 450,
+      "y": 130,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "leo-durocher",
@@ -2467,7 +3241,13 @@
     "caseNumber": "06",
     "row": 1,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 585,
+      "y": 130,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "dick-williams",
@@ -2486,7 +3266,13 @@
     "caseNumber": "06",
     "row": 2,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 45,
+      "y": 285,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "whitey-herzog",
@@ -2505,7 +3291,13 @@
     "caseNumber": "06",
     "row": 2,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 180,
+      "y": 285,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "tommy-lasorda",
@@ -2524,7 +3316,13 @@
     "caseNumber": "06",
     "row": 2,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 315,
+      "y": 285,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "bobby-cox",
@@ -2543,7 +3341,13 @@
     "caseNumber": "06",
     "row": 2,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 450,
+      "y": 285,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "earl-weaver",
@@ -2562,7 +3366,13 @@
     "caseNumber": "06",
     "row": 2,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 585,
+      "y": 285,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "tony-la-russa",
@@ -2581,7 +3391,13 @@
     "caseNumber": "06",
     "row": 3,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 45,
+      "y": 440,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "joe-torre",
@@ -2600,7 +3416,13 @@
     "caseNumber": "06",
     "row": 3,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 180,
+      "y": 440,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "dennis-eckersley",
@@ -2619,7 +3441,13 @@
     "caseNumber": "06",
     "row": 3,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 315,
+      "y": 440,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "goose-gossage",
@@ -2638,7 +3466,13 @@
     "caseNumber": "06",
     "row": 3,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 450,
+      "y": 440,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "rollie-fingers",
@@ -2657,7 +3491,13 @@
     "caseNumber": "06",
     "row": 3,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 585,
+      "y": 440,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "hoyt-wilhelm",
@@ -2676,7 +3516,13 @@
     "caseNumber": "06",
     "row": 4,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 45,
+      "y": 595,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "lee-smith",
@@ -2695,7 +3541,13 @@
     "caseNumber": "06",
     "row": 4,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 180,
+      "y": 595,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "trevor-hoffman",
@@ -2714,7 +3566,13 @@
     "caseNumber": "06",
     "row": 4,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 315,
+      "y": 595,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "bruce-sutter",
@@ -2733,7 +3591,13 @@
     "caseNumber": "06",
     "row": 4,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 450,
+      "y": 595,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "catfish-hunter",
@@ -2752,7 +3616,13 @@
     "caseNumber": "06",
     "row": 4,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 585,
+      "y": 595,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "bert-blyleven",
@@ -2771,7 +3641,13 @@
     "caseNumber": "06",
     "row": 5,
     "column": 1,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 45,
+      "y": 750,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "don-sutton",
@@ -2790,7 +3666,13 @@
     "caseNumber": "06",
     "row": 5,
     "column": 2,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 180,
+      "y": 750,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "jim-palmer",
@@ -2809,7 +3691,13 @@
     "caseNumber": "06",
     "row": 5,
     "column": 3,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 315,
+      "y": 750,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "gaylord-perry",
@@ -2828,7 +3716,13 @@
     "caseNumber": "06",
     "row": 5,
     "column": 4,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 450,
+      "y": 750,
+      "width": 125,
+      "height": 175
+    }
   },
   {
     "slug": "phil-niekro",
@@ -2847,6 +3741,12 @@
     "caseNumber": "06",
     "row": 5,
     "column": 5,
-    "contentStatus": "needs-review"
+    "contentStatus": "needs-review",
+    "crop": {
+      "x": 585,
+      "y": 750,
+      "width": 125,
+      "height": 175
+    }
   }
 ]
