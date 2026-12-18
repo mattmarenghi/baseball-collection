@@ -72,7 +72,58 @@
       "y": 135,
       "width": 125,
       "height": 175
-    }
+    },
+    "fullName": "Rickey Nelson Henley Henderson",
+    "birthDate": "December 25, 1958",
+    "deathDate": "December 20, 2024",
+    "teams": [
+      "Oakland Athletics",
+      "New York Yankees",
+      "Toronto Blue Jays",
+      "San Diego Padres",
+      "Los Angeles Angels",
+      "New York Mets",
+      "Seattle Mariners",
+      "Boston Red Sox",
+      "Los Angeles Dodgers"
+    ],
+    "careerStory": "Henderson turned the leadoff spot into a stage of its own. His combination of speed, power, patience, and theatrical confidence let him change a game before the middle of the order ever came to the plate.",
+    "hallOfFame": {
+      "organization": "National Baseball Hall of Fame and Museum",
+      "inductionYear": 2009
+    },
+    "careerStats": [
+      {
+        "label": "Games",
+        "value": "3,081"
+      },
+      {
+        "label": "Hits",
+        "value": "3,055"
+      },
+      {
+        "label": "Runs",
+        "value": "2,295"
+      },
+      {
+        "label": "Home runs",
+        "value": "297"
+      },
+      {
+        "label": "Stolen bases",
+        "value": "1,406"
+      },
+      {
+        "label": "Batting average",
+        "value": ".279"
+      },
+      {
+        "label": "OPS",
+        "value": ".820"
+      }
+    ],
+    "portraitUrl": "https://baseballhall.org/sites/default/files/rickey%20henderson.newherobio.jpg",
+    "plaqueUrl": "https://baseballhall.org/sites/default/files/Henderson%2C%20Rickey%20plaque%20o_1_0.png"
   },
   {
     "slug": "ichiro-suzuki",

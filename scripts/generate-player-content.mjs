@@ -12,7 +12,7 @@ const cases = [
 const known = {
   'CC Sabathia': { kicker: 'Modern era', role: 'Left-handed pitcher', years: '2001–2019', bio: 'A commanding left-hander whose durability, competitiveness, and late-career reinvention made him one of his generation’s defining pitchers.', achievements: ['2007 American League Cy Young Award', 'Six-time All-Star', '2009 World Series champion'], sourceUrl: 'https://baseballhall.org/hall-of-famers/sabathia-cc' },
   'Tom Glavine': { kicker: 'Modern era', role: 'Left-handed pitcher', years: '1987–2008', bio: 'The precise, poised ace of Atlanta’s great rotation, Glavine built a career on changing speeds, locating the fastball, and competing deep into games.', achievements: ['1995 World Series MVP', 'Two-time National League Cy Young Award', 'Ten-time All-Star'], sourceUrl: 'https://baseballhall.org/hall-of-famers/glavine-tom' },
-  'Rickey Henderson': { kicker: 'The immortals', role: 'Left fielder', years: '1979–2003', bio: 'Baseball’s ultimate table-setter, Henderson combined an electric leadoff presence with unmatched baserunning instinct and a career-long appetite for the big moment.', achievements: ['1990 American League MVP', 'Ten-time All-Star', 'Baseball’s all-time stolen-base leader'], sourceUrl: 'https://baseballhall.org/hall-of-famers/henderson-rickey' }
+  'Rickey Henderson': { kicker: 'The immortals', role: 'Left fielder', years: '1979–2003', bio: 'Baseball’s ultimate table-setter, Henderson combined an electric leadoff presence with unmatched baserunning instinct and a career-long appetite for the big moment.', achievements: ['1990 American League MVP', 'Ten-time All-Star', 'Baseball’s all-time stolen-base leader'], sourceUrl: 'https://baseballhall.org/hall-of-famers/henderson-rickey', fullName: 'Rickey Nelson Henley Henderson', birthDate: 'December 25, 1958', deathDate: 'December 20, 2024', teams: ['Oakland Athletics', 'New York Yankees', 'Toronto Blue Jays', 'San Diego Padres', 'Los Angeles Angels', 'New York Mets', 'Seattle Mariners', 'Boston Red Sox', 'Los Angeles Dodgers'], careerStory: 'Henderson turned the leadoff spot into a stage of its own. His combination of speed, power, patience, and theatrical confidence let him change a game before the middle of the order ever came to the plate.', hallOfFame: { organization: 'National Baseball Hall of Fame and Museum', inductionYear: 2009 }, careerStats: [{ label: 'Games', value: '3,081' }, { label: 'Hits', value: '3,055' }, { label: 'Runs', value: '2,295' }, { label: 'Home runs', value: '297' }, { label: 'Stolen bases', value: '1,406' }, { label: 'Batting average', value: '.279' }, { label: 'OPS', value: '.820' }], portraitUrl: 'https://baseballhall.org/sites/default/files/rickey%20henderson.newherobio.jpg', plaqueUrl: 'https://baseballhall.org/sites/default/files/Henderson%2C%20Rickey%20plaque%20o_1_0.png' }
 };
 
 // Coordinates are measured against the cleaned 720×960 master case photos.
@@ -50,7 +50,8 @@ for (const [caseSlug, caseNumber, caseTitle, featured] of cases) {
       row,
       column,
       contentStatus: source ? 'source-ready' : isNamed ? 'needs-review' : 'placeholder'
-      ,crop: { x: geometry.x[column - 1], y: geometry.y[row - 1], width: geometry.width, height: geometry.height }
+      ,crop: { x: geometry.x[column - 1], y: geometry.y[row - 1], width: geometry.width, height: geometry.height },
+      ...(source || {})
     });
   }
 }

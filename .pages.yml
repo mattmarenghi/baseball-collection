@@ -55,3 +55,33 @@ content:
                 type: number
               - name: height
                 type: number
+          - name: fullName
+            type: string
+          - name: birthDate
+            type: string
+          - name: deathDate
+            type: string
+          - name: teams
+            type: string
+            list: true
+          - name: careerStory
+            type: text
+          - name: hallOfFame
+            type: object
+            fields:
+              - name: organization
+                type: string
+              - name: inductionYear
+                type: number
+          - name: careerStats
+            type: object
+            list: true
+            fields:
+              - name: label
+                type: string
+              - name: value
+                type: string
+          - name: portraitUrl
+            type: string
+          - name: plaqueUrl
+            type: string

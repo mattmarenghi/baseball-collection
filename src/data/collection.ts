@@ -16,6 +16,15 @@ export type Player = {
   contentStatus: 'source-ready' | 'placeholder' | 'needs-review';
   sourceUrl?: string;
   crop: { x: number; y: number; width: number; height: number };
+  fullName?: string;
+  birthDate?: string;
+  deathDate?: string;
+  teams?: string[];
+  careerStory?: string;
+  hallOfFame?: { organization: string; inductionYear: number };
+  careerStats?: { label: string; value: string }[];
+  portraitUrl?: string;
+  plaqueUrl?: string;
 };
 
 export type CaseRecord = {
