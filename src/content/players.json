@@ -1,2383 +1,8 @@
 [
   {
-    "slug": "golden-age-1-1-pending",
-    "name": "Ralph Kiner",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 1,
-    "column": 1,
-    "contentStatus": "needs-review"
-  },
-  {
-    "slug": "golden-age-1-2-pending",
-    "name": "George Kell",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 1,
-    "column": 2,
-    "contentStatus": "needs-review"
-  },
-  {
-    "slug": "golden-age-1-3-pending",
-    "name": "Bob Lemon",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 1,
-    "column": 3,
-    "contentStatus": "needs-review"
-  },
-  {
-    "slug": "golden-age-1-4-pending",
-    "name": "Jim Bunning",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 1,
-    "column": 4,
-    "contentStatus": "needs-review"
-  },
-  {
-    "slug": "golden-age-1-5-pending",
-    "name": "Robin Roberts",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 1,
-    "column": 5,
-    "contentStatus": "needs-review"
-  },
-  {
-    "slug": "golden-age-2-1-pending",
-    "name": "Identification pending — Case 01 / Row 2 / Position 1",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 2,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "golden-age-2-2-pending",
-    "name": "Identification pending — Case 01 / Row 2 / Position 2",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 2,
-    "column": 2,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "golden-age-2-3-pending",
-    "name": "Identification pending — Case 01 / Row 2 / Position 3",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 2,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "golden-age-2-4-pending",
-    "name": "Identification pending — Case 01 / Row 2 / Position 4",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 2,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "golden-age-2-5-pending",
-    "name": "Identification pending — Case 01 / Row 2 / Position 5",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 2,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "golden-age-3-1-pending",
-    "name": "Identification pending — Case 01 / Row 3 / Position 1",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 3,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "golden-age-3-2-pending",
-    "name": "Identification pending — Case 01 / Row 3 / Position 2",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 3,
-    "column": 2,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "golden-age-3-3-pending",
-    "name": "Identification pending — Case 01 / Row 3 / Position 3",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 3,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "golden-age-3-4-pending",
-    "name": "Identification pending — Case 01 / Row 3 / Position 4",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 3,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "golden-age-3-5-pending",
-    "name": "Identification pending — Case 01 / Row 3 / Position 5",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 3,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "golden-age-4-1-pending",
-    "name": "Identification pending — Case 01 / Row 4 / Position 1",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 4,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "golden-age-4-2-pending",
-    "name": "Identification pending — Case 01 / Row 4 / Position 2",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 4,
-    "column": 2,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "golden-age-4-3-pending",
-    "name": "Identification pending — Case 01 / Row 4 / Position 3",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 4,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "golden-age-4-4-pending",
-    "name": "Identification pending — Case 01 / Row 4 / Position 4",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 4,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "golden-age-4-5-pending",
-    "name": "Identification pending — Case 01 / Row 4 / Position 5",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 4,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "golden-age-5-1-pending",
-    "name": "Identification pending — Case 01 / Row 5 / Position 1",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 5,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "golden-age-5-2-pending",
-    "name": "Identification pending — Case 01 / Row 5 / Position 2",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 5,
-    "column": 2,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "golden-age-5-3-pending",
-    "name": "Identification pending — Case 01 / Row 5 / Position 3",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 5,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "golden-age-5-4-pending",
-    "name": "Identification pending — Case 01 / Row 5 / Position 4",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 5,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "golden-age-5-5-pending",
-    "name": "Identification pending — Case 01 / Row 5 / Position 5",
-    "kicker": "The Golden Age · case 01",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "golden-age",
-    "caseNumber": "01",
-    "row": 5,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "masters-of-the-mound-1-1-pending",
-    "name": "Doug Harvey",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 1,
-    "column": 1,
-    "contentStatus": "needs-review"
-  },
-  {
-    "slug": "masters-of-the-mound-1-2-pending",
-    "name": "Jocko Conlan",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 1,
-    "column": 2,
-    "contentStatus": "needs-review"
-  },
-  {
-    "slug": "masters-of-the-mound-1-3-pending",
-    "name": "Happy Chandler",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 1,
-    "column": 3,
-    "contentStatus": "needs-review"
-  },
-  {
-    "slug": "masters-of-the-mound-1-4-pending",
-    "name": "Bud Selig",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 1,
-    "column": 4,
-    "contentStatus": "needs-review"
-  },
-  {
-    "slug": "masters-of-the-mound-1-5-pending",
-    "name": "Leo Durocher",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 1,
-    "column": 5,
-    "contentStatus": "needs-review"
-  },
-  {
-    "slug": "masters-of-the-mound-2-1-pending",
-    "name": "Identification pending — Case 02 / Row 2 / Position 1",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 2,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "masters-of-the-mound-2-2-pending",
-    "name": "Identification pending — Case 02 / Row 2 / Position 2",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 2,
-    "column": 2,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "masters-of-the-mound-2-3-pending",
-    "name": "Identification pending — Case 02 / Row 2 / Position 3",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 2,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "masters-of-the-mound-2-4-pending",
-    "name": "Identification pending — Case 02 / Row 2 / Position 4",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 2,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "masters-of-the-mound-2-5-pending",
-    "name": "Identification pending — Case 02 / Row 2 / Position 5",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 2,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "masters-of-the-mound-3-1-pending",
-    "name": "Identification pending — Case 02 / Row 3 / Position 1",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 3,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "masters-of-the-mound-3-2-pending",
-    "name": "Identification pending — Case 02 / Row 3 / Position 2",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 3,
-    "column": 2,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "masters-of-the-mound-3-3-pending",
-    "name": "Identification pending — Case 02 / Row 3 / Position 3",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 3,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "masters-of-the-mound-3-4-pending",
-    "name": "Identification pending — Case 02 / Row 3 / Position 4",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 3,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "masters-of-the-mound-3-5-pending",
-    "name": "Identification pending — Case 02 / Row 3 / Position 5",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 3,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "masters-of-the-mound-4-1-pending",
-    "name": "Identification pending — Case 02 / Row 4 / Position 1",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 4,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "masters-of-the-mound-4-2-pending",
-    "name": "Identification pending — Case 02 / Row 4 / Position 2",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 4,
-    "column": 2,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "masters-of-the-mound-4-3-pending",
-    "name": "Identification pending — Case 02 / Row 4 / Position 3",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 4,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "masters-of-the-mound-4-4-pending",
-    "name": "Identification pending — Case 02 / Row 4 / Position 4",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 4,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "masters-of-the-mound-4-5-pending",
-    "name": "Identification pending — Case 02 / Row 4 / Position 5",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 4,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "masters-of-the-mound-5-1-pending",
-    "name": "Identification pending — Case 02 / Row 5 / Position 1",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 5,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "masters-of-the-mound-5-2-pending",
-    "name": "Identification pending — Case 02 / Row 5 / Position 2",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 5,
-    "column": 2,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "masters-of-the-mound-5-3-pending",
-    "name": "Identification pending — Case 02 / Row 5 / Position 3",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 5,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "masters-of-the-mound-5-4-pending",
-    "name": "Identification pending — Case 02 / Row 5 / Position 4",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 5,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "masters-of-the-mound-5-5-pending",
-    "name": "Identification pending — Case 02 / Row 5 / Position 5",
-    "kicker": "Masters of the Mound · case 02",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "masters-of-the-mound",
-    "caseNumber": "02",
-    "row": 5,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "cc-sabathia",
-    "name": "CC Sabathia",
-    "kicker": "Modern era",
-    "role": "Left-handed pitcher",
-    "years": "2001–2019",
-    "bio": "A commanding left-hander whose durability, competitiveness, and late-career reinvention made him one of his generation’s defining pitchers.",
-    "achievements": [
-      "2007 American League Cy Young Award",
-      "Six-time All-Star",
-      "2009 World Series champion"
-    ],
-    "sourceUrl": "https://baseballhall.org/hall-of-famers/sabathia-cc",
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 1,
-    "column": 1,
-    "contentStatus": "source-ready"
-  },
-  {
-    "slug": "modern-and-international-1-2-pending",
-    "name": "Mike Mussina",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 1,
-    "column": 2,
-    "contentStatus": "needs-review"
-  },
-  {
-    "slug": "tom-glavine",
-    "name": "Tom Glavine",
-    "kicker": "Modern era",
-    "role": "Left-handed pitcher",
-    "years": "1987–2008",
-    "bio": "The precise, poised ace of Atlanta’s great rotation, Glavine built a career on changing speeds, locating the fastball, and competing deep into games.",
-    "achievements": [
-      "1995 World Series MVP",
-      "Two-time National League Cy Young Award",
-      "Ten-time All-Star"
-    ],
-    "sourceUrl": "https://baseballhall.org/hall-of-famers/glavine-tom",
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 1,
-    "column": 3,
-    "contentStatus": "source-ready"
-  },
-  {
-    "slug": "modern-and-international-1-4-pending",
-    "name": "John Smoltz",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 1,
-    "column": 4,
-    "contentStatus": "needs-review"
-  },
-  {
-    "slug": "modern-and-international-1-5-pending",
-    "name": "Roger Clemens",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 1,
-    "column": 5,
-    "contentStatus": "needs-review"
-  },
-  {
-    "slug": "modern-and-international-2-1-pending",
-    "name": "Identification pending — Case 03 / Row 2 / Position 1",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 2,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "modern-and-international-2-2-pending",
-    "name": "Identification pending — Case 03 / Row 2 / Position 2",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 2,
-    "column": 2,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "modern-and-international-2-3-pending",
-    "name": "Identification pending — Case 03 / Row 2 / Position 3",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 2,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "modern-and-international-2-4-pending",
-    "name": "Identification pending — Case 03 / Row 2 / Position 4",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 2,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "modern-and-international-2-5-pending",
-    "name": "Identification pending — Case 03 / Row 2 / Position 5",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 2,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "modern-and-international-3-1-pending",
-    "name": "Identification pending — Case 03 / Row 3 / Position 1",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 3,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "modern-and-international-3-2-pending",
-    "name": "Identification pending — Case 03 / Row 3 / Position 2",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 3,
-    "column": 2,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "modern-and-international-3-3-pending",
-    "name": "Identification pending — Case 03 / Row 3 / Position 3",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 3,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "modern-and-international-3-4-pending",
-    "name": "Identification pending — Case 03 / Row 3 / Position 4",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 3,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "modern-and-international-3-5-pending",
-    "name": "Identification pending — Case 03 / Row 3 / Position 5",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 3,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "modern-and-international-4-1-pending",
-    "name": "Identification pending — Case 03 / Row 4 / Position 1",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 4,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "modern-and-international-4-2-pending",
-    "name": "Identification pending — Case 03 / Row 4 / Position 2",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 4,
-    "column": 2,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "modern-and-international-4-3-pending",
-    "name": "Identification pending — Case 03 / Row 4 / Position 3",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 4,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "modern-and-international-4-4-pending",
-    "name": "Identification pending — Case 03 / Row 4 / Position 4",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 4,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "modern-and-international-4-5-pending",
-    "name": "Identification pending — Case 03 / Row 4 / Position 5",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 4,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "modern-and-international-5-1-pending",
-    "name": "Identification pending — Case 03 / Row 5 / Position 1",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 5,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "modern-and-international-5-2-pending",
-    "name": "Identification pending — Case 03 / Row 5 / Position 2",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 5,
-    "column": 2,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "modern-and-international-5-3-pending",
-    "name": "Identification pending — Case 03 / Row 5 / Position 3",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 5,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "modern-and-international-5-4-pending",
-    "name": "Identification pending — Case 03 / Row 5 / Position 4",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 5,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "modern-and-international-5-5-pending",
-    "name": "Identification pending — Case 03 / Row 5 / Position 5",
-    "kicker": "Modern Superstars · case 03",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "modern-and-international",
-    "caseNumber": "03",
-    "row": 5,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-1-1-pending",
-    "name": "Identification in progress",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 1,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-1-2-pending",
-    "name": "Nameplates to be confirmed",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 1,
-    "column": 2,
-    "contentStatus": "needs-review"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-1-3-pending",
-    "name": "Identification pending — Case 04 / Row 1 / Position 3",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 1,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-1-4-pending",
-    "name": "Identification pending — Case 04 / Row 1 / Position 4",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 1,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-1-5-pending",
-    "name": "Identification pending — Case 04 / Row 1 / Position 5",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 1,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-2-1-pending",
-    "name": "Identification pending — Case 04 / Row 2 / Position 1",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 2,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-2-2-pending",
-    "name": "Identification pending — Case 04 / Row 2 / Position 2",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 2,
-    "column": 2,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-2-3-pending",
-    "name": "Identification pending — Case 04 / Row 2 / Position 3",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 2,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-2-4-pending",
-    "name": "Identification pending — Case 04 / Row 2 / Position 4",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 2,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-2-5-pending",
-    "name": "Identification pending — Case 04 / Row 2 / Position 5",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 2,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-3-1-pending",
-    "name": "Identification pending — Case 04 / Row 3 / Position 1",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 3,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-3-2-pending",
-    "name": "Identification pending — Case 04 / Row 3 / Position 2",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 3,
-    "column": 2,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-3-3-pending",
-    "name": "Identification pending — Case 04 / Row 3 / Position 3",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 3,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-3-4-pending",
-    "name": "Identification pending — Case 04 / Row 3 / Position 4",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 3,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-3-5-pending",
-    "name": "Identification pending — Case 04 / Row 3 / Position 5",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 3,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-4-1-pending",
-    "name": "Identification pending — Case 04 / Row 4 / Position 1",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 4,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-4-2-pending",
-    "name": "Identification pending — Case 04 / Row 4 / Position 2",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 4,
-    "column": 2,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-4-3-pending",
-    "name": "Identification pending — Case 04 / Row 4 / Position 3",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 4,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-4-4-pending",
-    "name": "Identification pending — Case 04 / Row 4 / Position 4",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 4,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-4-5-pending",
-    "name": "Identification pending — Case 04 / Row 4 / Position 5",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 4,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-5-1-pending",
-    "name": "Identification pending — Case 04 / Row 5 / Position 1",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 5,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-5-2-pending",
-    "name": "Identification pending — Case 04 / Row 5 / Position 2",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 5,
-    "column": 2,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-5-3-pending",
-    "name": "Identification pending — Case 04 / Row 5 / Position 3",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 5,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-5-4-pending",
-    "name": "Identification pending — Case 04 / Row 5 / Position 4",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 5,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "pioneers-and-negro-leagues-5-5-pending",
-    "name": "Identification pending — Case 04 / Row 5 / Position 5",
-    "kicker": "Pioneers & Negro Leagues Legends · case 04",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "pioneers-and-negro-leagues",
-    "caseNumber": "04",
-    "row": 5,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-1-1-pending",
-    "name": "Hoyt Wilhelm",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 1,
-    "column": 1,
-    "contentStatus": "needs-review"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-1-2-pending",
-    "name": "Jack Morris",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 1,
-    "column": 2,
-    "contentStatus": "needs-review"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-1-3-pending",
-    "name": "Steve Carlton",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 1,
-    "column": 3,
-    "contentStatus": "needs-review"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-1-4-pending",
-    "name": "Dennis Eckersley",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 1,
-    "column": 4,
-    "contentStatus": "needs-review"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-1-5-pending",
-    "name": "Don Drysdale",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 1,
-    "column": 5,
-    "contentStatus": "needs-review"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-2-1-pending",
-    "name": "Identification pending — Case 05 / Row 2 / Position 1",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 2,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-2-2-pending",
-    "name": "Identification pending — Case 05 / Row 2 / Position 2",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 2,
-    "column": 2,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-2-3-pending",
-    "name": "Identification pending — Case 05 / Row 2 / Position 3",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 2,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-2-4-pending",
-    "name": "Identification pending — Case 05 / Row 2 / Position 4",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 2,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-2-5-pending",
-    "name": "Identification pending — Case 05 / Row 2 / Position 5",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 2,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-3-1-pending",
-    "name": "Identification pending — Case 05 / Row 3 / Position 1",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 3,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-3-2-pending",
-    "name": "Identification pending — Case 05 / Row 3 / Position 2",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 3,
-    "column": 2,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-3-3-pending",
-    "name": "Identification pending — Case 05 / Row 3 / Position 3",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 3,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-3-4-pending",
-    "name": "Identification pending — Case 05 / Row 3 / Position 4",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 3,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-3-5-pending",
-    "name": "Identification pending — Case 05 / Row 3 / Position 5",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 3,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-4-1-pending",
-    "name": "Identification pending — Case 05 / Row 4 / Position 1",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 4,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-4-2-pending",
-    "name": "Identification pending — Case 05 / Row 4 / Position 2",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 4,
-    "column": 2,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-4-3-pending",
-    "name": "Identification pending — Case 05 / Row 4 / Position 3",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 4,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-4-4-pending",
-    "name": "Identification pending — Case 05 / Row 4 / Position 4",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 4,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-4-5-pending",
-    "name": "Identification pending — Case 05 / Row 4 / Position 5",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 4,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-5-1-pending",
-    "name": "Identification pending — Case 05 / Row 5 / Position 1",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 5,
-    "column": 1,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-5-2-pending",
-    "name": "Identification pending — Case 05 / Row 5 / Position 2",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 5,
-    "column": 2,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-5-3-pending",
-    "name": "Identification pending — Case 05 / Row 5 / Position 3",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 5,
-    "column": 3,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-5-4-pending",
-    "name": "Identification pending — Case 05 / Row 5 / Position 4",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 5,
-    "column": 4,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "stars-of-the-60s-80s-5-5-pending",
-    "name": "Identification pending — Case 05 / Row 5 / Position 5",
-    "kicker": "The Stars · case 05",
-    "role": "Collection record pending confirmation",
-    "years": "Physical label under review",
-    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
-    "achievements": [
-      "Identification pending",
-      "Career notes pending",
-      "Collection details pending"
-    ],
-    "sourceUrl": null,
-    "caseSlug": "stars-of-the-60s-80s",
-    "caseNumber": "05",
-    "row": 5,
-    "column": 5,
-    "contentStatus": "placeholder"
-  },
-  {
-    "slug": "the-immortals-1-1-pending",
+    "slug": "cal-ripken-jr",
     "name": "Cal Ripken Jr.",
-    "kicker": "The Immortals · case 06",
+    "kicker": "The Immortals · case 01",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2388,15 +13,15 @@
     ],
     "sourceUrl": null,
     "caseSlug": "the-immortals",
-    "caseNumber": "06",
+    "caseNumber": "01",
     "row": 1,
     "column": 1,
     "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-1-2-pending",
+    "slug": "derek-jeter",
     "name": "Derek Jeter",
-    "kicker": "The Immortals · case 06",
+    "kicker": "The Immortals · case 01",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2407,7 +32,7 @@
     ],
     "sourceUrl": null,
     "caseSlug": "the-immortals",
-    "caseNumber": "06",
+    "caseNumber": "01",
     "row": 1,
     "column": 2,
     "contentStatus": "needs-review"
@@ -2426,15 +51,15 @@
     ],
     "sourceUrl": "https://baseballhall.org/hall-of-famers/henderson-rickey",
     "caseSlug": "the-immortals",
-    "caseNumber": "06",
+    "caseNumber": "01",
     "row": 1,
     "column": 3,
     "contentStatus": "source-ready"
   },
   {
-    "slug": "the-immortals-1-4-pending",
-    "name": "Pedro Martínez",
-    "kicker": "The Immortals · case 06",
+    "slug": "ichiro-suzuki",
+    "name": "Ichiro Suzuki",
+    "kicker": "The Immortals · case 01",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2445,15 +70,15 @@
     ],
     "sourceUrl": null,
     "caseSlug": "the-immortals",
-    "caseNumber": "06",
+    "caseNumber": "01",
     "row": 1,
     "column": 4,
     "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-1-5-pending",
+    "slug": "ken-griffey-jr",
     "name": "Ken Griffey Jr.",
-    "kicker": "The Immortals · case 06",
+    "kicker": "The Immortals · case 01",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2464,15 +89,2390 @@
     ],
     "sourceUrl": null,
     "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 1,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "george-brett",
+    "name": "George Brett",
+    "kicker": "The Immortals · case 01",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 2,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "mike-schmidt",
+    "name": "Mike Schmidt",
+    "kicker": "The Immortals · case 01",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 2,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "johnny-bench",
+    "name": "Johnny Bench",
+    "kicker": "The Immortals · case 01",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 2,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "reggie-jackson",
+    "name": "Reggie Jackson",
+    "kicker": "The Immortals · case 01",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 2,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "tony-gwynn",
+    "name": "Tony Gwynn",
+    "kicker": "The Immortals · case 01",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 2,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "joe-dimaggio",
+    "name": "Joe DiMaggio",
+    "kicker": "The Immortals · case 01",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 3,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "ted-williams",
+    "name": "Ted Williams",
+    "kicker": "The Immortals · case 01",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 3,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "willie-mays",
+    "name": "Willie Mays",
+    "kicker": "The Immortals · case 01",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 3,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "mickey-mantle",
+    "name": "Mickey Mantle",
+    "kicker": "The Immortals · case 01",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 3,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "hank-aaron",
+    "name": "Hank Aaron",
+    "kicker": "The Immortals · case 01",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 3,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "frank-robinson",
+    "name": "Frank Robinson",
+    "kicker": "The Immortals · case 01",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 4,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "stan-musial",
+    "name": "Stan Musial",
+    "kicker": "The Immortals · case 01",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 4,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "sandy-koufax",
+    "name": "Sandy Koufax",
+    "kicker": "The Immortals · case 01",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 4,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "bob-gibson",
+    "name": "Bob Gibson",
+    "kicker": "The Immortals · case 01",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 4,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "nolan-ryan",
+    "name": "Nolan Ryan",
+    "kicker": "The Immortals · case 01",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 4,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "greg-maddux",
+    "name": "Greg Maddux",
+    "kicker": "The Immortals · case 01",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 5,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "pedro-martinez",
+    "name": "Pedro Martínez",
+    "kicker": "The Immortals · case 01",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 5,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "tom-seaver",
+    "name": "Tom Seaver",
+    "kicker": "The Immortals · case 01",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 5,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "randy-johnson",
+    "name": "Randy Johnson",
+    "kicker": "The Immortals · case 01",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 5,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "mariano-rivera",
+    "name": "Mariano Rivera",
+    "kicker": "The Immortals · case 01",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "the-immortals",
+    "caseNumber": "01",
+    "row": 5,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "connie-mack",
+    "name": "Connie Mack",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 1,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "joe-sewell",
+    "name": "Joe Sewell",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 1,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "bill-terry",
+    "name": "Bill Terry",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 1,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "billy-herman",
+    "name": "Billy Herman",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 1,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "rick-ferrell",
+    "name": "Rick Ferrell",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 1,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "lefty-gomez",
+    "name": "Lefty Gomez",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 2,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "carl-hubbell",
+    "name": "Carl Hubbell",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 2,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "johnny-mize",
+    "name": "Johnny Mize",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 2,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "luke-appling",
+    "name": "Luke Appling",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 2,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "bill-dickey",
+    "name": "Bill Dickey",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 2,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "judy-johnson",
+    "name": "Judy Johnson",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 3,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "cool-papa-bell",
+    "name": "Cool Papa Bell",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 3,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "buck-leonard",
+    "name": "Buck Leonard",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 3,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "buck-o-neil",
+    "name": "Buck O'Neil",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 3,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "leon-day",
+    "name": "Leon Day",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 3,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "ray-dandridge",
+    "name": "Ray Dandridge",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 4,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "larry-doby",
+    "name": "Larry Doby",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 4,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "monte-irvin",
+    "name": "Monte Irvin",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 4,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "minnie-minoso",
+    "name": "Minnie Miñoso",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 4,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "lou-boudreau",
+    "name": "Lou Boudreau",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 4,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "bobby-doerr",
+    "name": "Bobby Doerr",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 5,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "enos-slaughter",
+    "name": "Enos Slaughter",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 5,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "phil-rizzuto",
+    "name": "Phil Rizzuto",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 5,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "red-schoendienst",
+    "name": "Red Schoendienst",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 5,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "ralph-kiner",
+    "name": "Ralph Kiner",
+    "kicker": "Pioneers & Negro Leagues Legends · case 02",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "pioneers-and-negro-leagues",
+    "caseNumber": "02",
+    "row": 5,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "early-wynn",
+    "name": "Early Wynn",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 1,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "george-kell",
+    "name": "George Kell",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 1,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "bob-lemon",
+    "name": "Bob Lemon",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 1,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "jim-bunning",
+    "name": "Jim Bunning",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 1,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "robin-roberts",
+    "name": "Robin Roberts",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 1,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "richie-ashburn",
+    "name": "Richie Ashburn",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 2,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "luis-aparicio",
+    "name": "Luis Aparicio",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 2,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "pee-wee-reese",
+    "name": "Pee Wee Reese",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 2,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "bill-mazeroski",
+    "name": "Bill Mazeroski",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 2,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "duke-snider",
+    "name": "Duke Snider",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 2,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "eddie-mathews",
+    "name": "Eddie Mathews",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 3,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "roy-campanella",
+    "name": "Roy Campanella",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 3,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "yogi-berra",
+    "name": "Yogi Berra",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 3,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "al-kaline",
+    "name": "Al Kaline",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 3,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "ernie-banks",
+    "name": "Ernie Banks",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 3,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "orlando-cepeda",
+    "name": "Orlando Cepeda",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 4,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "harmon-killebrew",
+    "name": "Harmon Killebrew",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 4,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "brooks-robinson",
+    "name": "Brooks Robinson",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 4,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "carl-yastrzemski",
+    "name": "Carl Yastrzemski",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 4,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "willie-mccovey",
+    "name": "Willie McCovey",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 4,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "juan-marichal",
+    "name": "Juan Marichal",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 5,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "warren-spahn",
+    "name": "Warren Spahn",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 5,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "whitey-ford",
+    "name": "Whitey Ford",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 5,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "bob-feller",
+    "name": "Bob Feller",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 5,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "billy-williams",
+    "name": "Billy Williams",
+    "kicker": "The Golden Age · case 03",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "golden-age",
+    "caseNumber": "03",
+    "row": 5,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "jim-kaat",
+    "name": "Jim Kaat",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 1,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "jack-morris",
+    "name": "Jack Morris",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 1,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "steve-carlton",
+    "name": "Steve Carlton",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 1,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "fergie-jenkins",
+    "name": "Fergie Jenkins",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 1,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "don-drysdale",
+    "name": "Don Drysdale",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 1,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "tony-oliva",
+    "name": "Tony Oliva",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 2,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "tony-perez",
+    "name": "Tony Pérez",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 2,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "dave-parker",
+    "name": "Dave Parker",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 2,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "ron-santo",
+    "name": "Ron Santo",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 2,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "ted-simmons",
+    "name": "Ted Simmons",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 2,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "joe-morgan",
+    "name": "Joe Morgan",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 3,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "rod-carew",
+    "name": "Rod Carew",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 3,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "robin-yount",
+    "name": "Robin Yount",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 3,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "eddie-murray",
+    "name": "Eddie Murray",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 3,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "paul-molitor",
+    "name": "Paul Molitor",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 3,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "willie-stargell",
+    "name": "Willie Stargell",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 4,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "lou-brock",
+    "name": "Lou Brock",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 4,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "pete-rose",
+    "name": "Pete Rose",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 4,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "dave-winfield",
+    "name": "Dave Winfield",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 4,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "wade-boggs",
+    "name": "Wade Boggs",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 4,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "gary-carter",
+    "name": "Gary Carter",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 5,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "carlton-fisk",
+    "name": "Carlton Fisk",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 5,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "ryne-sandberg",
+    "name": "Ryne Sandberg",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 5,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "andre-dawson",
+    "name": "Andre Dawson",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 5,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "jim-rice",
+    "name": "Jim Rice",
+    "kicker": "The Stars · case 04",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "stars-of-the-60s-80s",
+    "caseNumber": "04",
+    "row": 5,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "cc-sabathia",
+    "name": "CC Sabathia",
+    "kicker": "Modern era",
+    "role": "Left-handed pitcher",
+    "years": "2001–2019",
+    "bio": "A commanding left-hander whose durability, competitiveness, and late-career reinvention made him one of his generation’s defining pitchers.",
+    "achievements": [
+      "2007 American League Cy Young Award",
+      "Six-time All-Star",
+      "2009 World Series champion"
+    ],
+    "sourceUrl": "https://baseballhall.org/hall-of-famers/sabathia-cc",
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 1,
+    "column": 1,
+    "contentStatus": "source-ready"
+  },
+  {
+    "slug": "mike-mussina",
+    "name": "Mike Mussina",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 1,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "tom-glavine",
+    "name": "Tom Glavine",
+    "kicker": "Modern era",
+    "role": "Left-handed pitcher",
+    "years": "1987–2008",
+    "bio": "The precise, poised ace of Atlanta’s great rotation, Glavine built a career on changing speeds, locating the fastball, and competing deep into games.",
+    "achievements": [
+      "1995 World Series MVP",
+      "Two-time National League Cy Young Award",
+      "Ten-time All-Star"
+    ],
+    "sourceUrl": "https://baseballhall.org/hall-of-famers/glavine-tom",
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 1,
+    "column": 3,
+    "contentStatus": "source-ready"
+  },
+  {
+    "slug": "john-smoltz",
+    "name": "John Smoltz",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 1,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "roger-clemens",
+    "name": "Roger Clemens",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 1,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "barry-larkin",
+    "name": "Barry Larkin",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 2,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "alan-trammell",
+    "name": "Alan Trammell",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 2,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "ozzie-smith",
+    "name": "Ozzie Smith",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 2,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "roberto-alomar",
+    "name": "Roberto Alomar",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 2,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "tim-raines",
+    "name": "Tim Raines",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 2,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "chipper-jones",
+    "name": "Chipper Jones",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 3,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "barry-bonds",
+    "name": "Barry Bonds",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 3,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "frank-thomas",
+    "name": "Frank Thomas",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 3,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "miguel-cabrera",
+    "name": "Miguel Cabrera",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 3,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "jeff-bagwell",
+    "name": "Jeff Bagwell",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 3,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "kirby-puckett",
+    "name": "Kirby Puckett",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 4,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "vladimir-guerrero",
+    "name": "Vladimir Guerrero",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 4,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "larry-walker",
+    "name": "Larry Walker",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 4,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "fred-mcgriff",
+    "name": "Fred McGriff",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 4,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "jim-thome",
+    "name": "Jim Thome",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 4,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "ivan-rodriguez",
+    "name": "Iván Rodríguez",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 5,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "mike-piazza",
+    "name": "Mike Piazza",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 5,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "edgar-martinez",
+    "name": "Edgar Martínez",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 5,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "harold-baines",
+    "name": "Harold Baines",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 5,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "sadaharu-oh",
+    "name": "Sadaharu Oh",
+    "kicker": "Modern Superstars · case 05",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "modern-and-international",
+    "caseNumber": "05",
+    "row": 5,
+    "column": 5,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "doug-harvey",
+    "name": "Doug Harvey",
+    "kicker": "Masters of the Mound · case 06",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "masters-of-the-mound",
+    "caseNumber": "06",
+    "row": 1,
+    "column": 1,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "jocko-conlan",
+    "name": "Jocko Conlan",
+    "kicker": "Masters of the Mound · case 06",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "masters-of-the-mound",
+    "caseNumber": "06",
+    "row": 1,
+    "column": 2,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "happy-chandler",
+    "name": "Happy Chandler",
+    "kicker": "Masters of the Mound · case 06",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "masters-of-the-mound",
+    "caseNumber": "06",
+    "row": 1,
+    "column": 3,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "bud-selig",
+    "name": "Bud Selig",
+    "kicker": "Masters of the Mound · case 06",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "masters-of-the-mound",
+    "caseNumber": "06",
+    "row": 1,
+    "column": 4,
+    "contentStatus": "needs-review"
+  },
+  {
+    "slug": "leo-durocher",
+    "name": "Leo Durocher",
+    "kicker": "Masters of the Mound · case 06",
+    "role": "Collection record pending confirmation",
+    "years": "Physical label under review",
+    "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
+    "achievements": [
+      "Identification pending",
+      "Career notes pending",
+      "Collection details pending"
+    ],
+    "sourceUrl": null,
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 1,
     "column": 5,
     "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-2-1-pending",
-    "name": "Identification pending — Case 06 / Row 2 / Position 1",
-    "kicker": "The Immortals · case 06",
+    "slug": "dick-williams",
+    "name": "Dick Williams",
+    "kicker": "Masters of the Mound · case 06",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2482,16 +2482,16 @@
       "Collection details pending"
     ],
     "sourceUrl": null,
-    "caseSlug": "the-immortals",
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 2,
     "column": 1,
-    "contentStatus": "placeholder"
+    "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-2-2-pending",
-    "name": "Identification pending — Case 06 / Row 2 / Position 2",
-    "kicker": "The Immortals · case 06",
+    "slug": "whitey-herzog",
+    "name": "Whitey Herzog",
+    "kicker": "Masters of the Mound · case 06",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2501,16 +2501,16 @@
       "Collection details pending"
     ],
     "sourceUrl": null,
-    "caseSlug": "the-immortals",
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 2,
     "column": 2,
-    "contentStatus": "placeholder"
+    "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-2-3-pending",
-    "name": "Identification pending — Case 06 / Row 2 / Position 3",
-    "kicker": "The Immortals · case 06",
+    "slug": "tommy-lasorda",
+    "name": "Tommy Lasorda",
+    "kicker": "Masters of the Mound · case 06",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2520,16 +2520,16 @@
       "Collection details pending"
     ],
     "sourceUrl": null,
-    "caseSlug": "the-immortals",
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 2,
     "column": 3,
-    "contentStatus": "placeholder"
+    "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-2-4-pending",
-    "name": "Identification pending — Case 06 / Row 2 / Position 4",
-    "kicker": "The Immortals · case 06",
+    "slug": "bobby-cox",
+    "name": "Bobby Cox",
+    "kicker": "Masters of the Mound · case 06",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2539,16 +2539,16 @@
       "Collection details pending"
     ],
     "sourceUrl": null,
-    "caseSlug": "the-immortals",
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 2,
     "column": 4,
-    "contentStatus": "placeholder"
+    "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-2-5-pending",
-    "name": "Identification pending — Case 06 / Row 2 / Position 5",
-    "kicker": "The Immortals · case 06",
+    "slug": "earl-weaver",
+    "name": "Earl Weaver",
+    "kicker": "Masters of the Mound · case 06",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2558,16 +2558,16 @@
       "Collection details pending"
     ],
     "sourceUrl": null,
-    "caseSlug": "the-immortals",
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 2,
     "column": 5,
-    "contentStatus": "placeholder"
+    "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-3-1-pending",
-    "name": "Identification pending — Case 06 / Row 3 / Position 1",
-    "kicker": "The Immortals · case 06",
+    "slug": "tony-la-russa",
+    "name": "Tony La Russa",
+    "kicker": "Masters of the Mound · case 06",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2577,16 +2577,16 @@
       "Collection details pending"
     ],
     "sourceUrl": null,
-    "caseSlug": "the-immortals",
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 3,
     "column": 1,
-    "contentStatus": "placeholder"
+    "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-3-2-pending",
-    "name": "Identification pending — Case 06 / Row 3 / Position 2",
-    "kicker": "The Immortals · case 06",
+    "slug": "joe-torre",
+    "name": "Joe Torre",
+    "kicker": "Masters of the Mound · case 06",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2596,16 +2596,16 @@
       "Collection details pending"
     ],
     "sourceUrl": null,
-    "caseSlug": "the-immortals",
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 3,
     "column": 2,
-    "contentStatus": "placeholder"
+    "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-3-3-pending",
-    "name": "Identification pending — Case 06 / Row 3 / Position 3",
-    "kicker": "The Immortals · case 06",
+    "slug": "dennis-eckersley",
+    "name": "Dennis Eckersley",
+    "kicker": "Masters of the Mound · case 06",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2615,16 +2615,16 @@
       "Collection details pending"
     ],
     "sourceUrl": null,
-    "caseSlug": "the-immortals",
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 3,
     "column": 3,
-    "contentStatus": "placeholder"
+    "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-3-4-pending",
-    "name": "Identification pending — Case 06 / Row 3 / Position 4",
-    "kicker": "The Immortals · case 06",
+    "slug": "goose-gossage",
+    "name": "Goose Gossage",
+    "kicker": "Masters of the Mound · case 06",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2634,16 +2634,16 @@
       "Collection details pending"
     ],
     "sourceUrl": null,
-    "caseSlug": "the-immortals",
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 3,
     "column": 4,
-    "contentStatus": "placeholder"
+    "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-3-5-pending",
-    "name": "Identification pending — Case 06 / Row 3 / Position 5",
-    "kicker": "The Immortals · case 06",
+    "slug": "rollie-fingers",
+    "name": "Rollie Fingers",
+    "kicker": "Masters of the Mound · case 06",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2653,16 +2653,16 @@
       "Collection details pending"
     ],
     "sourceUrl": null,
-    "caseSlug": "the-immortals",
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 3,
     "column": 5,
-    "contentStatus": "placeholder"
+    "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-4-1-pending",
-    "name": "Identification pending — Case 06 / Row 4 / Position 1",
-    "kicker": "The Immortals · case 06",
+    "slug": "hoyt-wilhelm",
+    "name": "Hoyt Wilhelm",
+    "kicker": "Masters of the Mound · case 06",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2672,16 +2672,16 @@
       "Collection details pending"
     ],
     "sourceUrl": null,
-    "caseSlug": "the-immortals",
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 4,
     "column": 1,
-    "contentStatus": "placeholder"
+    "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-4-2-pending",
-    "name": "Identification pending — Case 06 / Row 4 / Position 2",
-    "kicker": "The Immortals · case 06",
+    "slug": "lee-smith",
+    "name": "Lee Smith",
+    "kicker": "Masters of the Mound · case 06",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2691,16 +2691,16 @@
       "Collection details pending"
     ],
     "sourceUrl": null,
-    "caseSlug": "the-immortals",
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 4,
     "column": 2,
-    "contentStatus": "placeholder"
+    "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-4-3-pending",
-    "name": "Identification pending — Case 06 / Row 4 / Position 3",
-    "kicker": "The Immortals · case 06",
+    "slug": "trevor-hoffman",
+    "name": "Trevor Hoffman",
+    "kicker": "Masters of the Mound · case 06",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2710,16 +2710,16 @@
       "Collection details pending"
     ],
     "sourceUrl": null,
-    "caseSlug": "the-immortals",
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 4,
     "column": 3,
-    "contentStatus": "placeholder"
+    "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-4-4-pending",
-    "name": "Identification pending — Case 06 / Row 4 / Position 4",
-    "kicker": "The Immortals · case 06",
+    "slug": "bruce-sutter",
+    "name": "Bruce Sutter",
+    "kicker": "Masters of the Mound · case 06",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2729,16 +2729,16 @@
       "Collection details pending"
     ],
     "sourceUrl": null,
-    "caseSlug": "the-immortals",
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 4,
     "column": 4,
-    "contentStatus": "placeholder"
+    "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-4-5-pending",
-    "name": "Identification pending — Case 06 / Row 4 / Position 5",
-    "kicker": "The Immortals · case 06",
+    "slug": "catfish-hunter",
+    "name": "Catfish Hunter",
+    "kicker": "Masters of the Mound · case 06",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2748,16 +2748,16 @@
       "Collection details pending"
     ],
     "sourceUrl": null,
-    "caseSlug": "the-immortals",
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 4,
     "column": 5,
-    "contentStatus": "placeholder"
+    "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-5-1-pending",
-    "name": "Identification pending — Case 06 / Row 5 / Position 1",
-    "kicker": "The Immortals · case 06",
+    "slug": "bert-blyleven",
+    "name": "Bert Blyleven",
+    "kicker": "Masters of the Mound · case 06",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2767,16 +2767,16 @@
       "Collection details pending"
     ],
     "sourceUrl": null,
-    "caseSlug": "the-immortals",
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 5,
     "column": 1,
-    "contentStatus": "placeholder"
+    "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-5-2-pending",
-    "name": "Identification pending — Case 06 / Row 5 / Position 2",
-    "kicker": "The Immortals · case 06",
+    "slug": "don-sutton",
+    "name": "Don Sutton",
+    "kicker": "Masters of the Mound · case 06",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2786,16 +2786,16 @@
       "Collection details pending"
     ],
     "sourceUrl": null,
-    "caseSlug": "the-immortals",
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 5,
     "column": 2,
-    "contentStatus": "placeholder"
+    "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-5-3-pending",
-    "name": "Identification pending — Case 06 / Row 5 / Position 3",
-    "kicker": "The Immortals · case 06",
+    "slug": "jim-palmer",
+    "name": "Jim Palmer",
+    "kicker": "Masters of the Mound · case 06",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2805,16 +2805,16 @@
       "Collection details pending"
     ],
     "sourceUrl": null,
-    "caseSlug": "the-immortals",
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 5,
     "column": 3,
-    "contentStatus": "placeholder"
+    "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-5-4-pending",
-    "name": "Identification pending — Case 06 / Row 5 / Position 4",
-    "kicker": "The Immortals · case 06",
+    "slug": "gaylord-perry",
+    "name": "Gaylord Perry",
+    "kicker": "Masters of the Mound · case 06",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2824,16 +2824,16 @@
       "Collection details pending"
     ],
     "sourceUrl": null,
-    "caseSlug": "the-immortals",
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 5,
     "column": 4,
-    "contentStatus": "placeholder"
+    "contentStatus": "needs-review"
   },
   {
-    "slug": "the-immortals-5-5-pending",
-    "name": "Identification pending — Case 06 / Row 5 / Position 5",
-    "kicker": "The Immortals · case 06",
+    "slug": "phil-niekro",
+    "name": "Phil Niekro",
+    "kicker": "Masters of the Mound · case 06",
     "role": "Collection record pending confirmation",
     "years": "Physical label under review",
     "bio": "This placeholder preserves a physical position in the display case. The player identification and biography will be added after the nameplate is confirmed.",
@@ -2843,10 +2843,10 @@
       "Collection details pending"
     ],
     "sourceUrl": null,
-    "caseSlug": "the-immortals",
+    "caseSlug": "masters-of-the-mound",
     "caseNumber": "06",
     "row": 5,
     "column": 5,
-    "contentStatus": "placeholder"
+    "contentStatus": "needs-review"
   }
 ]

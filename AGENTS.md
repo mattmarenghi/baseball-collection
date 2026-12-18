@@ -7,7 +7,7 @@ This is a static Astro website for a private collection of autographed baseballs
 ## Architecture
 
 - Astro generates the site statically; do not add a backend or database.
-- Collection content currently lives in `src/data/collection.ts` as structured records. The next content migration should move player and case records into individual JSON or Markdown files so Pages CMS can edit them independently.
+- Case metadata lives in `src/data/collection.ts`; the 150 player records live in `src/content/players.json` and are exposed through `.pages.yml` for Pages CMS editing.
 - Case slugs are permanent because they are used in QR codes.
 - A case record preserves physical order through row and column position data when the full collection is entered.
 - Never infer a player identity from an unclear photograph. Use `needs-review` or `Identification in progress` instead.
